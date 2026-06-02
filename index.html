@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>みんクロ 6月キックオフ｜運営からのお知らせ</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic UI', sans-serif;
+    background: #f7f6f3;
+    color: #1a1a1a;
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 5rem;
+  }
+  .header {
+    border-bottom: 1px solid #e0ddd6;
+    padding-bottom: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+  .header-date {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 0.5rem;
+  }
+  .header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.4;
+    margin-bottom: 0.3rem;
+  }
+  .header-sub {
+    font-size: 14px;
+    color: #666;
+  }
+  .section {
+    margin-bottom: 3rem;
+  }
+  .section-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .section-title .icon {
+    font-size: 20px;
+  }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
+    margin-bottom: 1.75rem;
+  }
+  .kpi {
+    background: #fff;
+    border: 1px solid #e0ddd6;
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+  }
+  .kpi-label {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 4px;
+  }
+  .kpi-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a1a;
+  }
+  .kpi-unit {
+    font-size: 13px;
+    color: #888;
+    margin-top: 2px;
+  }
+  .label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #666;
+    margin-bottom: 0.75rem;
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .highlight-list, .issue-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .highlight-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+    background: #fff;
+    border: 1px solid #e0ddd6;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+  }
+  .highlight-item::before {
+    content: "↗";
+    color: #1D9E75;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .issue-item {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+    border-left: 3px solid #e0ddd6;
+    padding: 4px 0 4px 12px;
+  }
+  .divider {
+    border: none;
+    border-top: 1px solid #e0ddd6;
+    margin: 1.5rem 0;
+  }
+  .try-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  @media (max-width: 540px) { .try-grid { grid-template-columns: 1fr; } }
+  .try-card {
+    background: #fff;
+    border: 1px solid #e0ddd6;
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+  }
+  .try-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 8px;
+  }
+  .badge-exchange { background: #E1F5EE; color: #0F6E56; }
+  .badge-daily    { background: #E6F1FB; color: #185FA5; }
+  .badge-task     { background: #FAEEDA; color: #854F0B; }
+  .badge-visible  { background: #EEEDFE; color: #3C3489; }
+  .try-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 5px;
+  }
+  .try-body {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.6;
+  }
+  .team-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .team-card {
+    background: #fff;
+    border: 1px solid #e0ddd6;
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+  }
+  .team-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .team-emoji { font-size: 20px; }
+  .team-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1a1a1a;
+  }
+  .team-count {
+    font-size: 12px;
+    color: #888;
+    background: #f0ede8;
+    padding: 2px 9px;
+    border-radius: 20px;
+    margin-left: auto;
+  }
+  .team-desc {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 10px;
+    line-height: 1.6;
+  }
+  .team-members {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .member-chip {
+    font-size: 12px;
+    background: #f0ede8;
+    color: #555;
+    padding: 3px 10px;
+    border-radius: 20px;
+  }
+  .slack-box {
+    background: #fff;
+    border: 1px solid #e0ddd6;
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .slack-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+  }
+  .slack-icon { flex-shrink: 0; font-size: 16px; margin-top: 2px; }
+  .pr-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+  }
+  .pr-card {
+    background: #fff;
+    border: 1px solid #e0ddd6;
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+  }
+  .pr-cat {
+    font-size: 11px;
+    color: #aaa;
+    margin-bottom: 5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .pr-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 4px;
+  }
+  .pr-body {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.6;
+  }
+  .voice-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .voice-item {
+    border-left: 3px solid #9FE1CB;
+    padding-left: 14px;
+  }
+  .voice-text {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 3px;
+  }
+  .voice-author {
+    font-size: 12px;
+    color: #aaa;
+  }
+  .footer {
+    text-align: center;
+    padding-top: 1rem;
+  }
+  .footer-main {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 4px;
+  }
+  .footer-sub {
+    font-size: 13px;
+    color: #aaa;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <p class="header-date">📅 2026年6月1日</p>
+    <h1>みんクロ 6月キックオフ</h1>
+    <p class="header-sub">運営からのお知らせ</p>
+  </div>
+
+  <!-- 1. 5月の振り返り -->
+  <div class="section">
+    <div class="section-title"><span class="icon">📊</span>5月の振り返り</div>
+
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-label">週報提出</div>
+        <div class="kpi-value">27<span style="font-size:16px;font-weight:400;">名</span></div>
+        <div class="kpi-unit">のべ60件</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">完成報告</div>
+        <div class="kpi-value">26<span style="font-size:16px;font-weight:400;">件</span></div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Notion</div>
+        <div class="kpi-value" style="font-size:16px;">ワークスペース枯渇！</div>
+        <div class="kpi-unit">活発な活用の証</div>
+      </div>
+    </div>
+
+    <span class="label">ハイライト</span>
+    <div class="highlight-list" style="margin-bottom:1.25rem;">
+      <div class="highlight-item">「触る」から「実装する」へのフェーズ移行が一気に進んだ1ヶ月</div>
+      <div class="highlight-item">育児・家計・採用・営業・経営判断と、実生活に染み込むAI活用が広がった</div>
+    </div>
+
+    <span class="label">運営が見えた4つの課題</span>
+    <div class="issue-list">
+      <div class="issue-item">「自分の課題が見つからない」未着手層が15〜20%滞留している</div>
+      <div class="issue-item">横の交流ニーズが、組（クラス）の枠を超えてきている</div>
+      <div class="issue-item">Cowork / Claude Code / Claude chatの使い分けなど「使い方マニュアル」が未整備</div>
+      <div class="issue-item">PRしたい・案件募集の声が眠っている</div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- 2. 6月の打ち手 -->
+  <div class="section">
+    <div class="section-title"><span class="icon">🎯</span>6月の重点課題と対策4選</div>
+    <div class="try-grid">
+      <div class="try-card">
+        <span class="try-badge badge-exchange">TRY ① 交流</span>
+        <div class="try-title">交流ドリブンでチーム再編成</div>
+        <div class="try-body">ニーズ別に5チームへ再編。自分のスタイルに合うチームを主軸に、他チームにも気軽に参加OK</div>
+      </div>
+      <div class="try-card">
+        <span class="try-badge badge-daily">TRY ② tips配信</span>
+        <div class="try-title">まいにちみんくろ</div>
+        <div class="try-body">完全未活用層を応援！朝にtipsをデイリー配信。「使いこなせるレベルまでの基本」を意識した問いを届けます</div>
+      </div>
+      <div class="try-card">
+        <span class="try-badge badge-task">TRY ③ 共通課題</span>
+        <div class="try-title">やることがない人向けのお題</div>
+        <div class="try-body">①「いつかやってみたいこと」のLPをつくる　②AX＆リスキルの研修パッケージをつくる</div>
+      </div>
+      <div class="try-card">
+        <span class="try-badge badge-visible">TRY ④ 見える化</span>
+        <div class="try-title">全クラスの週報を全員に公開</div>
+        <div class="try-body">全員を全組チャンネルに招待。「あの組すごい」が「自分もやってみよう」につながる横軸の循環を</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- 3. チーム発表 -->
+  <div class="section">
+    <div class="section-title"><span class="icon">👥</span>6月のチーム発表</div>
+    <div class="team-list">
+      <div class="team-card">
+        <div class="team-header">
+          <span class="team-emoji">🍱</span>
+          <span class="team-name">6-1 ランチ派</span>
+          <span class="team-count">8名</span>
+        </div>
+        <div class="team-desc">平日週1のオンラインランチ雑談を中心に。皮切りは木村智浩さんの事例会ランチから。</div>
+        <div class="team-members">
+          <span class="member-chip">山崎慧</span><span class="member-chip">そわゆうじ</span><span class="member-chip">白根孝昭</span><span class="member-chip">木村智浩 ★</span><span class="member-chip">廣川はるか</span><span class="member-chip">川口貴志</span><span class="member-chip">なかつかあかね</span><span class="member-chip">c.kobara</span>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-header">
+          <span class="team-emoji">🌅</span>
+          <span class="team-name">6-2 平日朝or夜活派</span>
+          <span class="team-count">8名</span>
+        </div>
+        <div class="team-desc">平日朝活（6:30〜7:30）／夜活（21:00〜）を中心に。時間帯はメンバーの声を聞いてから決定。</div>
+        <div class="team-members">
+          <span class="member-chip">大塚彩那</span><span class="member-chip">Sue</span><span class="member-chip">shimotaku</span><span class="member-chip">金田拓也</span><span class="member-chip">シンジ</span><span class="member-chip">中薗/田中萌子</span><span class="member-chip">たける</span><span class="member-chip">中村優</span>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-header">
+          <span class="team-emoji">🛠️</span>
+          <span class="team-name">6-3 日中 or 土日派</span>
+          <span class="team-count">9名</span>
+        </div>
+        <div class="team-desc">平日日中／土日のもくもく時間でつながろう。日程が合えば気軽に集合。</div>
+        <div class="team-members">
+          <span class="member-chip">荒井萌</span><span class="member-chip">法田貴之</span><span class="member-chip">近藤翼</span><span class="member-chip">笠松拓也</span><span class="member-chip">どん</span><span class="member-chip">Akihiko Tsujimura</span><span class="member-chip">fumi</span><span class="member-chip">溝上雅人</span><span class="member-chip">ヒロミチハセガワ</span>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-header">
+          <span class="team-emoji">🌙</span>
+          <span class="team-name">6-4 セルフ自走＆マイペース</span>
+          <span class="team-count">7名</span>
+        </div>
+        <div class="team-desc">「いまのままがいい」「テーマが明確」「物理的に交流困難」な方々のチーム。週報のみ提出。</div>
+        <div class="team-members">
+          <span class="member-chip">前田季子</span><span class="member-chip">清水翔太</span><span class="member-chip">大串和秀</span><span class="member-chip">Keiji Takeda</span><span class="member-chip">太田卓</span><span class="member-chip">しまねまさき</span><span class="member-chip">おのうまい</span>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-header">
+          <span class="team-emoji">🌱</span>
+          <span class="team-name">6-5 奇跡のリバイバル</span>
+          <span class="team-count">15名</span>
+        </div>
+        <div class="team-desc">5月末時点でアンケート未回答・週報未提出だけど「実は意志がある！」な方々。脅威の復活劇はあるのか。</div>
+        <div class="team-members">
+          <span class="member-chip">Yuji Hamasuna</span><span class="member-chip">松本和浩</span><span class="member-chip">石井麻子</span><span class="member-chip">金子真子</span><span class="member-chip">鷹鳥屋明</span><span class="member-chip">小笠浩史</span><span class="member-chip">牛見暁</span><span class="member-chip">音田智也</span><span class="member-chip">張宜晃</span><span class="member-chip">岩森さゆり</span><span class="member-chip">五島淳</span><span class="member-chip">石井孝典</span><span class="member-chip">國保まなみ</span><span class="member-chip">木元宣昭</span><span class="member-chip">田中苑子</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- 4. Slackでお願いしたいこと -->
+  <div class="section">
+    <div class="section-title"><span class="icon">💬</span>Slackでお願いしたいこと</div>
+    <div class="slack-box">
+      <div class="slack-item"><span class="slack-icon">👋</span>新しいチャンネルに入ったらひとこと挨拶を。「○○組から来ました、6月よろしくお願いします！」レベルでOK</div>
+      <div class="slack-item"><span class="slack-icon">📅</span>6-1〜6-3チームは、6月の交流会の日時を決めましょう</div>
+      <div class="slack-item"><span class="slack-icon">✋</span>共通課題に参加したい人は声をあげてください。分科会を立ち上げます（いなければ何もしませんw）</div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- 5. メンバーPR -->
+  <div class="section">
+    <div class="section-title"><span class="icon">📣</span>メンバーからのPR</div>
+    <div class="pr-grid">
+      <div class="pr-card">
+        <div class="pr-cat">🏠 住まい</div>
+        <div class="pr-name">前田季子さん（1組）</div>
+        <div class="pr-body">一都三県でお住まい探し（購入）または売却検討中の方へ。カウカモの仲介手数料割引＋担当者アサイン可能</div>
+      </div>
+      <div class="pr-card">
+        <div class="pr-cat">🤖 AI事業・サービス</div>
+        <div class="pr-name">Akihiko Tsujimuraさん（5組）</div>
+        <div class="pr-body">ギフトAIサービス新規ローンチ予定。テストユーザー＆業務委託でご協力いただける方を全方位募集</div>
+      </div>
+      <div class="pr-card">
+        <div class="pr-cat">🤖 AI事業・サービス</div>
+        <div class="pr-name">中薗/田中萌子さん（4組）</div>
+        <div class="pr-body">経営者・AIチームづくり向けのAIコーチングを提供中。組織ごと変えたい方はぜひ</div>
+      </div>
+      <div class="pr-card">
+        <div class="pr-cat">🤖 AI事業・サービス</div>
+        <div class="pr-name">おのうたくみさん（5組）</div>
+        <div class="pr-body">「経費精算が消える」「勤怠管理が消える」ゼロタッチサービス。Google+会計ソフト+Slackだけでコーポレート業務設計。話を聞いてくれる人5名ほど募集！</div>
+      </div>
+      <div class="pr-card">
+        <div class="pr-cat">👔 採用・人事</div>
+        <div class="pr-name">木村智浩さん（3組）</div>
+        <div class="pr-body">ガイアックスにて広報・新卒採用担当者を募集中。週4勤務／リモート可／未経験可</div>
+      </div>
+      <div class="pr-card">
+        <div class="pr-cat">📈 営業・受注改善</div>
+        <div class="pr-name">山崎慧さん（1組）</div>
+        <div class="pr-body">FairX株式会社。受注率改善・営業育成を実装。30分オンラインヒアリングにご協力ください</div>
+      </div>
+      <div class="pr-card">
+        <div class="pr-cat">🎙️ 表現・コンテンツ</div>
+        <div class="pr-name">荒井萌さん（3組）</div>
+        <div class="pr-body">司会等のお仕事募集中！</div>
+      </div>
+      <div class="pr-card">
+        <div class="pr-cat">🎵 表現・コンテンツ</div>
+        <div class="pr-name">法田貴之さん（3組）</div>
+        <div class="pr-body">「自分の理想の人生を音楽にして聞いてみたい人」モニター募集中</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- 6. メンバーの声 -->
+  <div class="section">
+    <div class="section-title"><span class="icon">💬</span>メンバーへのひとこと</div>
+    <div class="voice-list">
+      <div class="voice-item">
+        <div class="voice-text">まだ始められてない人！まず触ってみたら変わると思います！ファイト！ゴリゴリやってる人すごいですね！ボチボチの人！楽しみを見つけながら一緒に頑張りましょー！</div>
+        <div class="voice-author">— 前田季子さん（1組）</div>
+      </div>
+      <div class="voice-item">
+        <div class="voice-text">皆様とやることでアイデアも広がりますし、モチベーションも続くので、今後も刺激しあえたら嬉しいです。</div>
+        <div class="voice-author">— 清水翔太さん（1組）</div>
+      </div>
+      <div class="voice-item">
+        <div class="voice-text">皆さんの活動報告が面白くて、全部拝見しています。Claudeに触って報告するのがとても楽しいです。</div>
+        <div class="voice-author">— c.kobaraさん（6組）</div>
+      </div>
+      <div class="voice-item">
+        <div class="voice-text">多様なメンバーがいらっしゃって刺激もらってます！いずれClaude以外でもご一緒できることが生まれれば面白いなと思ってます！</div>
+        <div class="voice-author">— 山崎慧さん（1組）</div>
+      </div>
+      <div class="voice-item">
+        <div class="voice-text">同じく頑張っている人がいることで、自分も諦めずコツコツ続けることができています。</div>
+        <div class="voice-author">— 廣川はるかさん（3組）</div>
+      </div>
+      <div class="voice-item">
+        <div class="voice-text">AIはもっと便利だよー。</div>
+        <div class="voice-author">— 山本講師（2組）</div>
+      </div>
+      <div class="voice-item">
+        <div class="voice-text">とても参考にさせてもらってます！やる気継続できているのはタクミンはじめ、運営の皆さんと参加者のみなさんのおかげです！</div>
+        <div class="voice-author">— しまねまさきさん（6組）</div>
+      </div>
+      <div class="voice-item">
+        <div class="voice-text">みんなでそれぞれのやりたいことを応援し合おう</div>
+        <div class="voice-author">— 法田貴之さん（3組）</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+  <div class="footer">
+    <div class="footer-main">🎉 6月もどうぞよろしくお願いします！</div>
+    <div class="footer-sub">コミュニティの力で、一人ひとりのAI活用がさらに前に進む1ヶ月にしましょう。</div>
+  </div>
+
+</div>
+</body>
+</html>
